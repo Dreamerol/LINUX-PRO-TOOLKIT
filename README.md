@@ -15,9 +15,6 @@
 
 
 
-
-
-
 <h1 align="center">
      <a href="https://github.com/Dreamerol/CARDFOLIO"
      title="linux — CARDFOLIO • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer">
@@ -29,9 +26,6 @@
 
 
 
-
-
-<br>
 <br>
 
 
